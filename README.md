@@ -16,8 +16,8 @@
 
 같은 길을 달려도 각자에게 맞는 속도는 다릅니다. RunWay는 **어디로 달릴지, 어느 구간에서 속도를 조절할지, 지금 페이스가 내 몸에 맞는지**를 한 번의 러닝 안에서 연결한 모바일·워치 러닝 서비스입니다.
 
-<p align="center"><a href="docs/assets/readme/runway-film.mp4"><img src="docs/assets/readme/runway-film-preview.gif" alt="코스 추천부터 워치 코칭과 러닝 기록까지 이어지는 RunWay 소개 영상" width="720"></a></p>
-<p align="center"><a href="docs/assets/readme/runway-film.mp4">40초 소개 영상 보기</a> · <a href="docs/assets/readme/RunWay-presentation.pptx">발표자료 내려받기</a></p>
+<p align="center"><a href="https://eunseo-portfolio-eta.vercel.app/img/runway/runway-ad.mp4"><img src="docs/assets/readme/runway-film-preview.gif" alt="코스 추천부터 워치 코칭과 러닝 기록까지 이어지는 RunWay 소개 영상" width="720"></a></p>
+<p align="center"><a href="https://eunseo-portfolio-eta.vercel.app/img/runway/runway-ad.mp4">40초 소개 영상 보기</a> · <a href="docs/assets/readme/RunWay-presentation.pptx">발표자료 내려받기</a></p>
 
 ## 왜 만들었나
 
@@ -103,7 +103,7 @@
 
 ## 더 보기
 
-- [발표자료 PPTX](docs/assets/readme/RunWay-presentation.pptx) · [40초 소개 영상](docs/assets/readme/runway-film.mp4)
+- [발표자료 PPTX](docs/assets/readme/RunWay-presentation.pptx) · [40초 소개 영상](https://eunseo-portfolio-eta.vercel.app/img/runway/runway-ad.mp4)
 - [모바일 앱 실행 안내](frontend/README.md) · [워치 앱 실행 안내](wear/README.md)
 - [기능 범위](docs/design/mvp.md) · [설계 문서 목록](docs/README.md)
 
